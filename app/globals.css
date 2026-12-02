@@ -2,8 +2,8 @@
 
 /* Maize & Blue theme. Light ground, navy ink, maize only as a highlighter. */
 :root {
-  --ground: #f3f5f8;
-  --card: #ffffff;
+  --ground: #ffffff;
+  --card: #f6f8fb;
   --line: #dbe1ea;
   --ink: #0c1f3c;
   --muted: #4a586d;
