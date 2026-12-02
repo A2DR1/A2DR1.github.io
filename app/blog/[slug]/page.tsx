@@ -25,7 +25,7 @@ export default async function BlogPostPage({ params }: Params) {
   if (!post) notFound();
 
   return (
-    <div className="min-h-screen pt-24 pb-20">
+    <div className="min-h-screen pt-10 pb-20">
       <article className="max-w-3xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
           <Link href="/blog" className="text-dim hover:text-link text-sm transition-colors flex items-center gap-2">
