@@ -44,7 +44,7 @@ const news: NewsItem[] = [
   },
   {
     date: "Jul '25",
-    text: <>Joined Prof. Yunong Shi&apos;s group at Michigan to work on neural theorem proving.</>,
+    text: <>Started undergraduate research with Prof. Yunong Shi at Michigan on neural theorem proving.</>,
   },
 ];
 
@@ -208,8 +208,8 @@ export default function HomePage() {
         <p>
           I work on <span className="text-ink font-medium">machine learning for formal reasoning</span>: neural
           theorem proving in Lean 4, the systems that run proof search, and careful measurement of what actually helps.
-          I also study small models that learn exact algorithms. I&apos;m advised by Prof. Yunong Shi at Michigan and
-          work with Tianyu Hua and Prof. Nick Haber at Stanford.
+          I also study small models that learn exact algorithms. As an undergraduate researcher, I work with Prof.
+          Yunong Shi at Michigan and with Tianyu Hua and Prof. Nick Haber at Stanford.
         </p>
         <p>
           Contact me at <code className="text-sm bg-tint text-ink px-1.5 py-0.5 rounded">austinsz@umich.edu</code>.
