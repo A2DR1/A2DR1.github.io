@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import headshot from "@/public/headshot.jpg";
+import { A, EntryList, SectionTitle, type Entry } from "@/components/ui";
 
 // ─────────────────────────────────────────────
 // Data (keep in sync with the CV in public/austin_shen_cv.pdf)
@@ -87,14 +88,6 @@ const publications: Pub[] = [
   },
 ];
 
-type Entry = {
-  title: string;
-  period: string;
-  who: string;
-  bullets: string[];
-  link?: { label: string; href: string };
-};
-
 const research: Entry[] = [
   {
     title: "Snapshot Engine and Execution Audit for Neural Theorem Proving (Lean 4)",
@@ -161,57 +154,6 @@ const experience: Entry[] = [
     bullets: ["Built the serverless backend (Firebase, Node.js) and Stripe subscription pipeline for a pre-launch product."],
   },
 ];
-
-// ─────────────────────────────────────────────
-// Small pieces
-// ─────────────────────────────────────────────
-
-function A({ href, children }: { href: string; children: React.ReactNode }) {
-  const external = href.startsWith("http");
-  return (
-    <a
-      href={href}
-      className="text-link hover:underline underline-offset-2"
-      {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-    >
-      {children}
-    </a>
-  );
-}
-
-function SectionTitle({ id, children }: { id: string; children: React.ReactNode }) {
-  return (
-    <h2 id={id} className="scroll-mt-6 text-xl font-semibold text-ink mt-14 mb-5">
-      {children}
-    </h2>
-  );
-}
-
-function EntryList({ items }: { items: Entry[] }) {
-  return (
-    <div className="space-y-6">
-      {items.map((e) => (
-        <div key={e.title}>
-          <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-4">
-            <h3 className="font-semibold text-ink">{e.title}</h3>
-            <span className="text-sm text-dim shrink-0">{e.period}</span>
-          </div>
-          <p className="text-sm text-dim italic">{e.who}</p>
-          <ul className="mt-2 space-y-1 list-disc pl-5 text-[0.95rem] text-muted marker:text-faint">
-            {e.bullets.map((b) => (
-              <li key={b}>{b}</li>
-            ))}
-          </ul>
-          {e.link && (
-            <p className="mt-1 text-sm">
-              <A href={e.link.href}>{e.link.label} →</A>
-            </p>
-          )}
-        </div>
-      ))}
-    </div>
-  );
-}
 
 // ─────────────────────────────────────────────
 // Page
