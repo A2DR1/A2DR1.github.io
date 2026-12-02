@@ -7,7 +7,6 @@ const navLinks = [
   { label: "home", href: "/" },
   { label: "projects", href: "/projects" },
   { label: "blog", href: "/blog" },
-  { label: "contact", href: "/contact" },
 ];
 
 export default function Navbar() {
